@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ComplaintHub | TCE Grievance Portal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="tce_logo.png" width="80" height="60" alt="Logo">
+            THIAGARAJAR COLLEGE OF ENGINEERING
+        </a>
+    </div>
+</nav>
+<!-- BANNER -->
+<section class="hero-section"></section>
+<!-- FLOATING REGISTER CARD -->
+<section class="card-wrapper">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="auth-card">
+                    <h3 class="text-center mb-4">Student Registration</h3>
+                    <form>
+                        <input class="form-control mb-3" type="text" placeholder="Register Number" required pattern="[0-9]+" title="Register number should only contain numbers">
+                        <input class="form-control mb-3" type="text" placeholder="Name" required minlength="3" title="Name must be at least 3 characters long">
+                        <select class="form-control mb-3" required>
+                            <option value="" disabled selected>Select Department</option>
+                            <option value="ce">BE-CE</option>
+                            <option value="me">BE-ME</option>
+                            <option value="eee">BE-EEE</option>
+                            <option value="ece">BE-ECE</option>
+                            <option value="cse">BE-CSE</option>
+                            <option value="it">B.TECH-IT</option>
+                            <option value="arch">B.ARCH</option>
+                            <option value="mect">BE-MECHATRONICS</option>
+                        </select>
+                        <input class="form-control mb-3" type="email" placeholder="Email" required title="Enter a valid email address">
+                        <input class="form-control mb-3" type="password" placeholder="Password" required minlength="6" title="Password must be at least 6 characters">
+                        <input class="form-control mb-4" type="password" placeholder="Confirm Password" required minlength="6" title="Please re-enter the same password">
+                        <button class="btn btn-success w-100">
+                            <i class="fas fa-user-plus me-2"></i> Register
+                        </button>
+                    </form>
+                    <p class="text-center mt-3">
+                        Already registered? <a href="login.html">Login</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- INFO BAND -->
+<section class="info-band">
+    <div class="container text-center">
+        <h4>Student Onboarding</h4>
+        <p class="mt-2">
+            Register once to access grievance submission,
+            tracking, and updates across departments.
+        </p>
+    </div>
+</section>
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Thiagarajar College of Engineering</p>
+        <p>ComplaintHub | Grievance Redressal System</p>
+    </div>
+</footer>
+</body>
+</html>
